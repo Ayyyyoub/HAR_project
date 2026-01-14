@@ -1,0 +1,99 @@
+# Python
+_pycache_/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+backend/venv/
+
+# PyTorch et bibliothèques ML (fichiers volumineux)
+*.pyd
+*.dll
+.so.
+site-packages/
+
+# Fichiers temporaires
+*.log
+*.tmp
+temp_video.*
+*.mp4
+*.avi
+*.mov
+
+# Node modules (frontend)
+node_modules/
+*/node_modules/
+dist/
+build/
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Modèles pré-entraînés (si téléchargés localement)
+*.pth
+*.pt
+*.ckpt
+models/
+checkpoints/
+
+
+
+
+*.pdf
+venv/
+env/
+backend/venv/
+backend/env/
+
+node_modules/
+har-frontend/node_modules/
+
+__pycache__/
+*.pyc
+*.pyd
+*.dll
+*.so
+
+backend/uploads/*.mp4
+backend/uploads/*.avi
+
+.vscode/
+.idea/
+.DS_Store
+
+*.zip
+
+
+# Large directories (venv and node_modules)
+venv/
+node_modules/
+har-frontend/node_modules/
+
+# Your large zip file
+projet 8 (HAR).zip
+*.zip
+*.rar
+*.7z
+
+# Other common ignores
+__pycache__/
+backend/uploads/
+.DS_Store
